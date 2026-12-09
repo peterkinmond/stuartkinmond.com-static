@@ -48,9 +48,18 @@ const items = await Promise.all(
 </ul>
 
 <dialog class="lightbox" aria-label="Image viewer">
+<div class="lb-stage">
   <button class="lb-close" aria-label="Close">
     <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"
       ><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg
+    >
+  </button>
+  <button class="lb-fs" aria-label="Enter full screen" hidden>
+    <svg class="icon-enter" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"
+      ><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg
+    >
+    <svg class="icon-exit" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"
+      ><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg
     >
   </button>
   <button class="lb-nav lb-prev" aria-label="Previous image">
@@ -71,6 +80,7 @@ const items = await Promise.all(
       <span class="lb-count"></span>
     </figcaption>
   </figure>
+</div>
 </dialog>
 
 <script>
@@ -79,6 +89,7 @@ const items = await Promise.all(
 
   if (root && dlg) {
     const tiles = [...root.querySelectorAll<HTMLAnchorElement>('a.tile')];
+    const stage = dlg.querySelector<HTMLElement>('.lb-stage')!;
     const img = dlg.querySelector('img')!;
     const title = dlg.querySelector('.lb-title')!;
     const size = dlg.querySelector('.lb-size')!;
@@ -118,11 +129,33 @@ const items = await Promise.all(
     dlg.querySelector('.lb-close')!.addEventListener('click', () => dlg.close());
     dlg.querySelector('.lb-prev')!.addEventListener('click', () => show(index - 1));
     dlg.querySelector('.lb-next')!.addEventListener('click', () => show(index + 1));
-    dlg.addEventListener('close', () => document.documentElement.classList.remove('lb-open'));
+    dlg.addEventListener('close', () => {
+      document.documentElement.classList.remove('lb-open');
+      if (document.fullscreenElement) document.exitFullscreen();
+    });
+
+    // Full screen (hidden where unsupported, e.g. iPhone Safari)
+    const fsBtn = dlg.querySelector<HTMLButtonElement>('.lb-fs')!;
+    if (document.fullscreenEnabled && stage.requestFullscreen) {
+      fsBtn.hidden = false;
+      const toggleFs = () => {
+        if (document.fullscreenElement) document.exitFullscreen();
+        else stage.requestFullscreen().catch(() => {});
+      };
+      fsBtn.addEventListener('click', toggleFs);
+      document.addEventListener('fullscreenchange', () => {
+        const on = document.fullscreenElement === stage;
+        dlg.classList.toggle('is-fullscreen', on);
+        fsBtn.setAttribute('aria-label', on ? 'Exit full screen' : 'Enter full screen');
+      });
+      dlg.addEventListener('keydown', (e) => {
+        if (e.key === 'f' || e.key === 'F') toggleFs();
+      });
+    }
 
     // Click on the dark backdrop (but not the image or buttons) closes.
     dlg.addEventListener('click', (e) => {
-      if (e.target === dlg) dlg.close();
+      if (e.target === dlg || e.target === stage) dlg.close();
     });
 
     dlg.addEventListener('keydown', (e) => {

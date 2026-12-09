@@ -520,8 +520,15 @@ h1 {
   background: rgb(14 13 12 / 0.96);
 }
 .lightbox[open] {
+  display: block;
+}
+.lb-stage {
+  position: relative;
+  width: 100vw;
+  height: 100dvh;
   display: grid;
   place-items: center;
+  background: rgb(14 13 12 / 0.96);
 }
 .lightbox figure {
   margin: 0;
@@ -552,6 +559,7 @@ h1 {
   color: #b9b4ad;
 }
 .lb-close,
+.lb-fs,
 .lb-nav {
   position: absolute;
   background: rgb(255 255 255 / 0.08);
@@ -566,12 +574,33 @@ h1 {
   transition: background 0.15s;
 }
 .lb-close:hover,
+.lb-fs:hover,
 .lb-nav:hover {
   background: rgb(255 255 255 / 0.2);
 }
 .lb-close {
   top: 1rem;
   right: 1rem;
+}
+.lb-fs {
+  top: 1rem;
+  right: 4.5rem;
+}
+.lb-fs[hidden] {
+  display: none;
+}
+.lb-fs .icon-exit,
+.lightbox.is-fullscreen .lb-fs .icon-enter {
+  display: none;
+}
+.lightbox.is-fullscreen .lb-fs .icon-exit {
+  display: block;
+}
+.lightbox.is-fullscreen figure {
+  padding: 1rem 5rem 0.5rem;
+}
+.lightbox.is-fullscreen img {
+  max-height: calc(100dvh - 4.5rem);
 }
 .lb-nav {
   top: 50%;
