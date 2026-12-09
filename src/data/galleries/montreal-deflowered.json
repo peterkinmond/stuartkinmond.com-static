@@ -1,0 +1,39 @@
+{
+  "slug": "montreal-deflowered",
+  "title": "Montreal Deflowered",
+  "displayTitle": "Montreal Deflowered",
+  "group": "Paintings",
+  "bodyHtml": "<p>Relics from Montreal’s industrial heyday when it was the biggest grain shipping port in the world and a major industrial hub.</p>",
+  "images": [
+    {
+      "file": "01-last-ship.jpg",
+      "title": "Last Ship",
+      "size": "36\" × 30\""
+    },
+    {
+      "file": "02-falling-light.jpg",
+      "title": "Falling light",
+      "size": "48\" × 48\""
+    },
+    {
+      "file": "03-disappearance.jpg",
+      "title": "Disappearance",
+      "size": "36\" × 36\""
+    },
+    {
+      "file": "04-black-crane.jpg",
+      "title": "Black Crane",
+      "size": "36\" × 36\""
+    },
+    {
+      "file": "05-stability.jpg",
+      "title": "Stability",
+      "size": "30\" × 36\""
+    },
+    {
+      "file": "06-night-train.jpg",
+      "title": "Night Train",
+      "size": "60\" × 40\""
+    }
+  ]
+}

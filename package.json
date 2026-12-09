@@ -1,0 +1,22 @@
+{
+  "name": "stuartkinmond-com-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "scrape": "node scripts/scrape.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

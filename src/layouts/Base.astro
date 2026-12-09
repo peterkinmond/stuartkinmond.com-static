@@ -1,0 +1,137 @@
+---
+import '../styles/global.css';
+import { nav, EMAIL, INSTAGRAM } from '../lib/content';
+
+interface Props {
+  title?: string;
+  description?: string;
+  currentSlug?: string;
+  ogImage?: string;
+}
+const {
+  title,
+  description = 'Stuart Lanctôt Kinmond is an Ottawa visual artist working in paint, digital media and public art.',
+  currentSlug,
+  ogImage,
+} = Astro.props;
+const fullTitle = title ? `${title} | Stuart Lanctôt Kinmond` : 'Stuart Lanctôt Kinmond | Visual Artist';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={new URL(ogImage, Astro.site)} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="/" aria-label="Stuart Lanctôt Kinmond – home">
+          <span class="wordmark-name">Stuart Lanctôt Kinmond</span>
+          <span class="wordmark-role">Visual Artist</span>
+        </a>
+
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Menu</span>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"
+            ><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg
+          >
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <ul>
+            {
+              nav.map((g) =>
+                g.pages.length === 1 ? (
+                  <li>
+                    <a href={`/${g.pages[0].slug}/`} aria-current={currentSlug === g.pages[0].slug ? 'page' : undefined}>
+                      {g.group}
+                    </a>
+                  </li>
+                ) : (
+                  <li class="has-menu">
+                    <button aria-expanded="false" class={g.pages.some((p) => p.slug === currentSlug) ? 'is-current' : ''}>
+                      {g.group}
+                      <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"
+                        ><path d="M2 4.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg
+                      >
+                    </button>
+                    <ul class="submenu">
+                      {g.pages.map((p) => (
+                        <li>
+                          <a href={`/${p.slug}/`} aria-current={currentSlug === p.slug ? 'page' : undefined}>
+                            {p.title}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ),
+              )
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>
+          For purchase information, contact <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        </p>
+        <p>
+          <a href={INSTAGRAM} rel="noopener">Instagram @stuartduart</a>
+        </p>
+        <p class="copyright">© {year} Stuart Lanctôt Kinmond. All images are the artist’s own work.</p>
+      </div>
+    </footer>
+
+    <script>
+      const header = document.querySelector('.site-header')!;
+      const toggle = header.querySelector<HTMLButtonElement>('.nav-toggle')!;
+      const menuButtons = [...header.querySelectorAll<HTMLButtonElement>('.has-menu > button')];
+
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(open));
+        header.classList.toggle('nav-open', open);
+      });
+
+      const closeMenus = (except?: Element) =>
+        menuButtons.forEach((b) => {
+          if (b !== except) b.setAttribute('aria-expanded', 'false');
+        });
+
+      menuButtons.forEach((b) =>
+        b.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const open = b.getAttribute('aria-expanded') !== 'true';
+          closeMenus(b);
+          b.setAttribute('aria-expanded', String(open));
+        }),
+      );
+      document.addEventListener('click', () => closeMenus());
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenus();
+      });
+    </script>
+  </body>
+</html>

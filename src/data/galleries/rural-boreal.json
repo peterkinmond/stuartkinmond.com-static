@@ -1,0 +1,44 @@
+{
+  "slug": "rural-boreal",
+  "title": "Rural Boreal",
+  "displayTitle": "Rural Boreal",
+  "group": "Paintings",
+  "bodyHtml": "",
+  "images": [
+    {
+      "file": "01-three-beef.jpg",
+      "title": "Three Beef",
+      "size": null
+    },
+    {
+      "file": "02-algonquin-park.jpg",
+      "title": "Algonquin Park",
+      "size": null
+    },
+    {
+      "file": "03-catfish-bay.jpg",
+      "title": "Catfish Bay",
+      "size": null
+    },
+    {
+      "file": "04-portage.jpg",
+      "title": "Portage",
+      "size": null
+    },
+    {
+      "file": "05-windbound.jpg",
+      "title": "Windbound",
+      "size": null
+    },
+    {
+      "file": "06-pontiac.jpg",
+      "title": "Pontiac",
+      "size": null
+    },
+    {
+      "file": "07-dead-or-alive.jpg",
+      "title": "Dead or alive",
+      "size": null
+    }
+  ]
+}

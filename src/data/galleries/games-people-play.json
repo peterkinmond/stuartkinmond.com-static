@@ -1,0 +1,34 @@
+{
+  "slug": "games-people-play",
+  "title": "Games People Play",
+  "displayTitle": "Games People Play",
+  "group": "Digital Art",
+  "bodyHtml": "<p>The traditional board games represented in this series epitomize the face-to-face contact between friends before electronic media intervened.&nbsp; However,all these images, were created with a light pen on a digital painting tablet--by the very means which is criticized for undermining face-to-face contact.</p>",
+  "images": [
+    {
+      "file": "01-cornered.jpg",
+      "title": "Cornered",
+      "size": null
+    },
+    {
+      "file": "02-cross-words.jpg",
+      "title": "Cross Words",
+      "size": null
+    },
+    {
+      "file": "03-hotel-on-broadway.jpg",
+      "title": "Hotel on Broadway",
+      "size": null
+    },
+    {
+      "file": "04-multi-tasking.jpg",
+      "title": "Multi-tasking",
+      "size": null
+    },
+    {
+      "file": "05-what-do-nictitating-women-do-to-men.jpg",
+      "title": "What do nictitating women do to men?",
+      "size": null
+    }
+  ]
+}

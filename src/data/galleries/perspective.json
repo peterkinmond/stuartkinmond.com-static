@@ -1,0 +1,39 @@
+{
+  "slug": "perspective",
+  "title": "Perspective",
+  "displayTitle": "Perspective",
+  "group": "Paintings",
+  "bodyHtml": "<p>Early paintings done shortly after my escape from years working as an architect.&nbsp; Breaking the chains of strait lines, rigid perspective, and uncoloured surfaces.</p>",
+  "images": [
+    {
+      "file": "01-backyard.jpg",
+      "title": "Backyard",
+      "size": null
+    },
+    {
+      "file": "02-snow-clearance.jpg",
+      "title": "Snow Clearance",
+      "size": null
+    },
+    {
+      "file": "03-winter-sun.jpg",
+      "title": "Winter Sun",
+      "size": null
+    },
+    {
+      "file": "04-weekday.jpg",
+      "title": "Weekday",
+      "size": null
+    },
+    {
+      "file": "05-lake-ontario.jpg",
+      "title": "Lake Ontario",
+      "size": null
+    },
+    {
+      "file": "06-champlain-s-see.jpg",
+      "title": "Champlain’s See",
+      "size": null
+    }
+  ]
+}

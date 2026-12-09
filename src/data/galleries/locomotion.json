@@ -1,0 +1,29 @@
+{
+  "slug": "locomotion",
+  "title": "locomOtion",
+  "displayTitle": "locomOtion",
+  "group": "Public Art",
+  "bodyHtml": "<p>Commissioned by the City of Ottawa to install public art along the light rail transit line, Stuart Kinmond’s large-scale artwork, entitled locomOtion, is located at the Carleton University O-Train station.</p>\n<p>Stretching the length of the 40 meter platform this highly visible piece provides architectural identity and sense of place to the station. The sequence of deconstructed/reconstructed wheels plays with the idea of movement and travel.&nbsp; The reflective red circular shapes, naturally lit by day and by reflected light at night, identifies this place with the logo of the O-train. Completed in 2015</p>",
+  "images": [
+    {
+      "file": "01-view-from-the-west.jpg",
+      "title": "View from the west",
+      "size": null
+    },
+    {
+      "file": "02-platform-entry.jpg",
+      "title": "Platform entry",
+      "size": null
+    },
+    {
+      "file": "03-view-from-the-platform.jpg",
+      "title": "View from the platform",
+      "size": null
+    },
+    {
+      "file": "04-reflected-light.jpg",
+      "title": "Reflected light",
+      "size": null
+    }
+  ]
+}

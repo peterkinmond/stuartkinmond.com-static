@@ -1,0 +1,44 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Gallery from '../components/Gallery.astro';
+import { galleries, textPages, coverFor, imageFor } from '../lib/content';
+
+export function getStaticPaths() {
+  return [
+    ...galleries.map((g) => ({ params: { slug: g.slug }, props: { gallery: g, page: null } })),
+    ...textPages.map((p) => ({ params: { slug: p.slug }, props: { gallery: null, page: p } })),
+  ];
+}
+
+const { gallery, page } = Astro.props;
+const doc = gallery ?? page!;
+const plain = doc.bodyHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const description = plain ? plain.slice(0, 155).replace(/\s\S*$/, '…') : undefined;
+const og = gallery
+  ? (await getImage({ src: coverFor(gallery), width: 1200, format: 'jpeg', quality: 78 })).src
+  : undefined;
+---
+
+<Base title={doc.title} description={description} currentSlug={doc.slug} ogImage={og}>
+  <div class="wrap page">
+    <header class="page-header">
+      <p class="eyebrow">{doc.group}</p>
+      <h1>{doc.displayTitle}</h1>
+    </header>
+
+    {doc.bodyHtml && <div class="prose" set:html={doc.bodyHtml} />}
+
+    {
+      page && page.images.length > 0 && (
+        <div class="page-images">
+          {page.images.map((im) => (
+            <Image src={imageFor('pages', page.slug, im.file)} alt={im.alt} widths={[400, 700]} sizes="(min-width: 800px) 360px, 90vw" />
+          ))}
+        </div>
+      )
+    }
+
+    {gallery && <Gallery gallery={gallery} />}
+  </div>
+</Base>

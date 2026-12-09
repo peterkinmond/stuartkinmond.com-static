@@ -1,0 +1,24 @@
+{
+  "slug": "main2",
+  "title": "Main²",
+  "displayTitle": "Main²",
+  "group": "Public Art",
+  "bodyHtml": "<p>Won by national competition, this project comprises a small public square on a street that had none.&nbsp; Called Main² (Main square), the work includes 3 towers with coloured glass, pavement, seating and lighting.&nbsp; Each tower consists of 3 glass panels, with designs inspired by natural and man-made features of the neighbourhood.&nbsp; Completed in 2017</p>",
+  "images": [
+    {
+      "file": "01-view-from-the-street.jpg",
+      "title": "View from the street",
+      "size": null
+    },
+    {
+      "file": "02-view-of-the-square.jpg",
+      "title": "View of the Square",
+      "size": null
+    },
+    {
+      "file": "03-view-from-the-east.jpg",
+      "title": "View from the east",
+      "size": null
+    }
+  ]
+}

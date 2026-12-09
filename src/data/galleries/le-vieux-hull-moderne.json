@@ -1,0 +1,34 @@
+{
+  "slug": "le-vieux-hull-moderne",
+  "title": "le vieux Hull moderne",
+  "displayTitle": "le vieux Hull moderne",
+  "group": "Paintings",
+  "bodyHtml": "<p>Ottawa’s poor cousin across the river, tatty and funky, slipping glacially into gentrification.</p>",
+  "images": [
+    {
+      "file": "01-du-balcon.jpg",
+      "title": "Du balcon",
+      "size": "30\" × 30\""
+    },
+    {
+      "file": "02-la-terrasse.jpg",
+      "title": "La terrasse",
+      "size": "24\" × 24\""
+    },
+    {
+      "file": "03-le-salon.jpg",
+      "title": "Le salon",
+      "size": "29\" × 19\""
+    },
+    {
+      "file": "04-les-trois-davids.jpg",
+      "title": "Les trois Davids",
+      "size": "30\" × 17\""
+    },
+    {
+      "file": "05-noel.jpg",
+      "title": "Noel",
+      "size": "25\" × 23\""
+    }
+  ]
+}

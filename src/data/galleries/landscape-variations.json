@@ -1,0 +1,114 @@
+{
+  "slug": "landscape-variations",
+  "title": "Landscape Variations",
+  "displayTitle": "Landscape Variations",
+  "group": "Paintings",
+  "bodyHtml": "<p>The expression of landscape ranges from representational to conceptual, from photographic to imaginary and everything in between. This show explores some of those dimensions with acrylic paintings on canvas and some prints.</p>",
+  "images": [
+    {
+      "file": "01-high-sky.jpg",
+      "title": "High Sky",
+      "size": "32\" × 32\""
+    },
+    {
+      "file": "02-clouds-in-america.jpg",
+      "title": "Clouds in America",
+      "size": "32\" × 32\""
+    },
+    {
+      "file": "03-cloud-on-grid.jpg",
+      "title": "Cloud on Grid",
+      "size": "32\" × 32\""
+    },
+    {
+      "file": "04-contrails.jpg",
+      "title": "Contrails",
+      "size": "32\" × 32\""
+    },
+    {
+      "file": "05-grid-of-clouds.jpg",
+      "title": "Grid of Clouds",
+      "size": "28\" × 19\""
+    },
+    {
+      "file": "06-lake-and-clouds.jpg",
+      "title": "Lake and Clouds",
+      "size": "20\" × 20\""
+    },
+    {
+      "file": "07-cottage-lake.jpg",
+      "title": "Cottage Lake",
+      "size": "20\" × 20\""
+    },
+    {
+      "file": "08-booth-lake.jpg",
+      "title": "Booth Lake",
+      "size": "20\" × 20\""
+    },
+    {
+      "file": "09-mayo.jpg",
+      "title": "Mayo",
+      "size": "20\" × 20\""
+    },
+    {
+      "file": "10-hansel-and-gretel.jpg",
+      "title": "Hansel and Gretel",
+      "size": "29\" × 33\""
+    },
+    {
+      "file": "11-escarpment.jpg",
+      "title": "Escarpment",
+      "size": "28\" × 24\""
+    },
+    {
+      "file": "12-beaver-pond.jpg",
+      "title": "Beaver Pond",
+      "size": "15\" × 12\""
+    },
+    {
+      "file": "13-shoreline.jpg",
+      "title": "Shoreline",
+      "size": "15\" × 12\""
+    },
+    {
+      "file": "14-hill.jpg",
+      "title": "Hill",
+      "size": "30\" × 29\""
+    },
+    {
+      "file": "15-recombinated.jpg",
+      "title": "Recombinated",
+      "size": "60\" × 40\""
+    },
+    {
+      "file": "16-carnivoired.jpg",
+      "title": "Carnivoired",
+      "size": "51\" × 32\""
+    },
+    {
+      "file": "17-mechanized.jpg",
+      "title": "Mechanized",
+      "size": "42\" × 32\""
+    },
+    {
+      "file": "18-mayo-farm.jpg",
+      "title": "Mayo Farm",
+      "size": "14\" × 11\""
+    },
+    {
+      "file": "19-cloudfarm.jpg",
+      "title": "Cloudfarm",
+      "size": "26\" × 15\""
+    },
+    {
+      "file": "20-blinds-and-branches.jpg",
+      "title": "Blinds and Branches",
+      "size": "16\" × 11\""
+    },
+    {
+      "file": "21-code.jpg",
+      "title": "Code",
+      "size": "16\" × 11\""
+    }
+  ]
+}

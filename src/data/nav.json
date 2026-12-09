@@ -1,0 +1,134 @@
+[
+  {
+    "group": "Shows",
+    "pages": [
+      {
+        "title": "Across the Line",
+        "legacy": "across-the-line",
+        "slug": "across-the-line",
+        "kind": "gallery"
+      }
+    ]
+  },
+  {
+    "group": "Installation",
+    "pages": [
+      {
+        "title": "P. Rex (Plastisaurus Rex)",
+        "legacy": "p-rex",
+        "slug": "p-rex",
+        "kind": "gallery"
+      }
+    ]
+  },
+  {
+    "group": "Public Art",
+    "pages": [
+      {
+        "title": "Main²",
+        "legacy": "main²",
+        "slug": "main2",
+        "kind": "gallery"
+      },
+      {
+        "title": "locomOtion",
+        "legacy": "locomotion",
+        "slug": "locomotion",
+        "kind": "gallery"
+      }
+    ]
+  },
+  {
+    "group": "Digital Art",
+    "pages": [
+      {
+        "title": "Golden Gate Variations",
+        "legacy": "golden-gate-variations",
+        "slug": "golden-gate-variations",
+        "kind": "gallery"
+      },
+      {
+        "title": "Games People Play",
+        "legacy": "games-people-play",
+        "slug": "games-people-play",
+        "kind": "gallery"
+      }
+    ]
+  },
+  {
+    "group": "Paintings",
+    "pages": [
+      {
+        "title": "Landscape Variations",
+        "legacy": "landscape-variations",
+        "slug": "landscape-variations",
+        "kind": "gallery"
+      },
+      {
+        "title": "A Year of Walks",
+        "legacy": "ayearofwalks",
+        "slug": "ayearofwalks",
+        "kind": "gallery"
+      },
+      {
+        "title": "Montreal Deflowered",
+        "legacy": "montreal-deflowered",
+        "slug": "montreal-deflowered",
+        "kind": "gallery"
+      },
+      {
+        "title": "Ottawa Galore",
+        "legacy": "ottawa-galore",
+        "slug": "ottawa-galore",
+        "kind": "gallery"
+      },
+      {
+        "title": "Perspective",
+        "legacy": "perspective",
+        "slug": "perspective",
+        "kind": "gallery"
+      },
+      {
+        "title": "Rural Boreal",
+        "legacy": "rural-boreal",
+        "slug": "rural-boreal",
+        "kind": "gallery"
+      },
+      {
+        "title": "le vieux Hull moderne",
+        "legacy": "le-vieux-hull-moderne",
+        "slug": "le-vieux-hull-moderne",
+        "kind": "gallery"
+      }
+    ]
+  },
+  {
+    "group": "About",
+    "pages": [
+      {
+        "title": "Bio / Contact Info",
+        "legacy": "bio-contact-info",
+        "slug": "bio-contact-info",
+        "kind": "page"
+      },
+      {
+        "title": "Group Exhibitions",
+        "legacy": "group-exhibitions",
+        "slug": "group-exhibitions",
+        "kind": "page"
+      },
+      {
+        "title": "Public Art / Solo Exhibitions",
+        "legacy": "public-art-solo-exhibitions",
+        "slug": "public-art-solo-exhibitions",
+        "kind": "page"
+      },
+      {
+        "title": "Reviews",
+        "legacy": "reviews",
+        "slug": "reviews",
+        "kind": "page"
+      }
+    ]
+  }
+]

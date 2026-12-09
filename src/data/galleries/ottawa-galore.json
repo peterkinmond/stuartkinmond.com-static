@@ -1,0 +1,39 @@
+{
+  "slug": "ottawa-galore",
+  "title": "Ottawa Galore",
+  "displayTitle": "Ottawa Galore",
+  "group": "Paintings",
+  "bodyHtml": "<p>On Parliament Hill, there’s a whimsical array of romantic architecture, filled with politicians and civil servants.&nbsp; Go figure.</p>",
+  "images": [
+    {
+      "file": "01-hill-s-quilt.jpg",
+      "title": "Hill’s Quilt",
+      "size": "36\" × 36\""
+    },
+    {
+      "file": "02-coldest-day.jpg",
+      "title": "Coldest Day",
+      "size": "60\" × 48\""
+    },
+    {
+      "file": "03-monument.jpg",
+      "title": "Monument",
+      "size": "40\" × 60\""
+    },
+    {
+      "file": "04-party-on.jpg",
+      "title": "Party On!",
+      "size": "30\" × 36\""
+    },
+    {
+      "file": "05-red-riders.jpg",
+      "title": "Red Riders",
+      "size": "36\" × 36\""
+    },
+    {
+      "file": "06-survivor.jpg",
+      "title": "Survivor",
+      "size": "36\" × 36\""
+    }
+  ]
+}
