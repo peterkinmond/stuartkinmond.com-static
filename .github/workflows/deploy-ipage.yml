@@ -1,13 +1,8 @@
-name: Deploy to iPage
+name: Deploy to iPage (manual)
 
+# Manual only. The site is normally published by deploy-pages.yml.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-
-concurrency:
-  group: deploy
-  cancel-in-progress: true
 
 jobs:
   deploy:

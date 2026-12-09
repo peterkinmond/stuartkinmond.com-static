@@ -1,8 +1,11 @@
 import { defineConfig } from 'astro/config';
 
+// Defaults target the custom domain at the root. The GitHub Pages workflow
+// overrides these for the github.io project-site URL.
 export default defineConfig({
-  site: 'https://stuartkinmond.com',
-  // /p-rex/index.html – works on any plain Apache host with no rewrite rules.
+  site: process.env.SITE_URL || 'https://stuartkinmond.com',
+  base: process.env.BASE_PATH || '/',
+  // /p-rex/index.html – works on any static host with no rewrite rules.
   build: { format: 'directory' },
   trailingSlash: 'always',
 });

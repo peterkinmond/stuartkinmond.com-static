@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { nav, EMAIL, INSTAGRAM } from '../lib/content';
+import { url } from '../lib/url';
 
 interface Props {
   title?: string;
@@ -27,7 +28,7 @@ const year = new Date().getFullYear();
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
@@ -40,7 +41,7 @@ const year = new Date().getFullYear();
 
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="wordmark" href="/" aria-label="Stuart Kinmond – home">
+        <a class="wordmark" href={url('/')} aria-label="Stuart Kinmond – home">
           <span class="wordmark-name">Stuart Kinmond</span>
           <span class="wordmark-role">Visual Artist</span>
         </a>
@@ -58,7 +59,7 @@ const year = new Date().getFullYear();
               nav.map((g) =>
                 g.pages.length === 1 ? (
                   <li>
-                    <a href={`/${g.pages[0].slug}/`} aria-current={currentSlug === g.pages[0].slug ? 'page' : undefined}>
+                    <a href={url(`/${g.pages[0].slug}/`)} aria-current={currentSlug === g.pages[0].slug ? 'page' : undefined}>
                       {g.group}
                     </a>
                   </li>
@@ -73,7 +74,7 @@ const year = new Date().getFullYear();
                     <ul class="submenu">
                       {g.pages.map((p) => (
                         <li>
-                          <a href={`/${p.slug}/`} aria-current={currentSlug === p.slug ? 'page' : undefined}>
+                          <a href={url(`/${p.slug}/`)} aria-current={currentSlug === p.slug ? 'page' : undefined}>
                             {p.title}
                           </a>
                         </li>

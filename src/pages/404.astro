@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
 ---
 
 <Base title="Page not found">
@@ -8,6 +9,6 @@ import Base from '../layouts/Base.astro';
       <p class="eyebrow">404</p>
       <h1>Page not found</h1>
     </header>
-    <p class="prose">That page doesn’t exist. Try the menu above, or <a href="/">head back to the home page</a>.</p>
+    <p class="prose">That page doesn’t exist. Try the menu above, or <a href={url('/')}>head back to the home page</a>.</p>
   </div>
 </Base>
