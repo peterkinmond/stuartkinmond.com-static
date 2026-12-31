@@ -290,6 +290,12 @@ h1 {
   letter-spacing: -0.01em;
   margin: 0 0 1.25rem;
 }
+.hero .eyebrow {
+  font-size: 1.25rem;
+}
+.hero-name {
+  text-transform: uppercase;
+}
 .lede {
   font-size: 1.15rem;
   color: var(--muted);
