@@ -112,15 +112,15 @@
         "kind": "page"
       },
       {
-        "title": "Group Exhibitions",
-        "legacy": "group-exhibitions",
-        "slug": "group-exhibitions",
-        "kind": "page"
-      },
-      {
         "title": "Public Art / Solo Exhibitions",
         "legacy": "public-art-solo-exhibitions",
         "slug": "public-art-solo-exhibitions",
+        "kind": "page"
+      },
+      {
+        "title": "Group Exhibitions",
+        "legacy": "group-exhibitions",
+        "slug": "group-exhibitions",
         "kind": "page"
       },
       {
