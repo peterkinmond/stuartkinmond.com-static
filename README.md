@@ -41,19 +41,13 @@ npm run preview  # serves dist/ locally
 
 ## Publishing on GitHub Pages
 
-`.github/workflows/deploy-pages.yml` builds the site and publishes it on every push to `main`.
+`.github/workflows/deploy-pages.yml` builds the site and publishes it to https://stuartkinmond.com on every push to `main`.
 
-### One-time setup
-1. The repository must be **public** (Pages on private repos needs a paid GitHub plan).
-2. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Push to `main` (or run the workflow from the **Actions** tab). When it finishes, the site is at `https://<your-username>.github.io/stuartkinmond.com-static/`.
+### Settings this relies on
+- **GitHub → Settings → Pages:** Source is **GitHub Actions**, Custom domain is `stuartkinmond.com` (also recorded in `public/CNAME`), and **Enforce HTTPS** is ticked once the certificate is issued.
+- **DNS (at iPage):** the apex domain has four `A` records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `www` is a `CNAME` to `<your-username>.github.io`. The nameservers and email records (`MX`, `mx`, `mail`, `smtp`, `webmail`) stay with iPage, so don't cancel that plan without moving them.
 
-### Moving to stuartkinmond.com later
-1. In `.github/workflows/deploy-pages.yml`, delete the `SITE_URL` and `BASE_PATH` lines under **Build**. The defaults in `astro.config.mjs` then target the root of `https://stuartkinmond.com`.
-2. Add a file `public/CNAME` containing `stuartkinmond.com`.
-3. In **Settings → Pages**, set the custom domain and tick **Enforce HTTPS** once the certificate is issued.
-4. At the DNS provider, add four `A` records for the apex domain (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a `CNAME` for `www` pointing to `<your-username>.github.io`. Leave the nameservers and any email (MX) records alone.
-5. The old Drupal URL `/main²` is no longer redirected on GitHub Pages (that was an `.htaccess` rule). Add a small redirect page at `src/pages/main%C2%B2.astro` if it matters.
+The old Drupal URL `/main²` is not redirected on GitHub Pages (that was an `.htaccess` rule).
 
 ## Deploying to iPage (ipowerweb) instead
 
@@ -86,5 +80,5 @@ It only uploads and updates files; it never deletes anything else on the server.
 ## Notes
 
 - Old URLs like `/p-rex` keep working: Apache and GitHub Pages both redirect them to `/p-rex/`.
-- Internal links go through `src/lib/url.ts`, which adds the base path (`/stuartkinmond.com-static` on github.io, nothing on the custom domain). Use `url('/some-page/')` for any new root-relative link in `.astro` files.
+- Internal links go through `src/lib/url.ts`, which adds the base path if one is set with `BASE_PATH` (none on the custom domain). Use `url('/some-page/')` for any new root-relative link in `.astro` files.
 - Images in `src/assets/` are the full-size originals. The build produces smaller WebP versions for the grid and a larger one for the lightbox.
