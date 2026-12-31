@@ -116,18 +116,9 @@ a:hover {
   min-width: 0;
 }
 .wordmark-name {
-  white-space: nowrap;
   font-family: var(--serif);
-  font-size: clamp(0.88rem, 4.4vw, 1.2rem);
-  letter-spacing: clamp(0.06em, 0.9vw, 0.14em);
-  text-transform: uppercase;
-}
-.wordmark-role {
-  font-size: 0.68rem;
-  letter-spacing: 0.32em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-top: 3px;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
 }
 
 .site-nav ul {
@@ -164,6 +155,11 @@ a:hover {
 .site-nav button.is-current {
   color: var(--accent-dark);
   font-weight: 600;
+}
+
+.site-nav > ul > li > a,
+.site-nav > ul > li > button {
+  font-size: 1.1rem;
 }
 
 .has-menu {
