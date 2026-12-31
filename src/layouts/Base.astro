@@ -128,6 +128,8 @@ const year = new Date().getFullYear();
           b.setAttribute('aria-expanded', String(open));
         }),
       );
+      // Hovering one menu closes any other that was opened by clicking, so two never overlap.
+      menuButtons.forEach((b) => b.parentElement!.addEventListener('mouseenter', () => closeMenus(b)));
       document.addEventListener('click', () => closeMenus());
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeMenus();
